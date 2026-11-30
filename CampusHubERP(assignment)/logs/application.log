@@ -1,0 +1,760 @@
+2026-11-22 12:14:49,810 | INFO | campushub | Function Started: add_student
+2026-11-22 12:14:49,813 | INFO | campushub | Student Added: ST001
+2026-11-22 12:14:49,813 | INFO | campushub | Execution time for add_student: 0.002611 seconds
+2026-11-22 12:14:49,813 | INFO | campushub | Function Completed: add_student
+2026-11-22 12:14:49,815 | INFO | campushub | Function Started: get_student
+2026-11-22 12:14:49,816 | INFO | campushub | Execution time for get_student: 0.000760 seconds
+2026-11-22 12:14:49,816 | INFO | campushub | Function Completed: get_student
+2026-11-22 12:14:49,820 | INFO | campushub | Function Started: add_course
+2026-11-22 12:14:49,821 | INFO | campushub | Course Added: CS001
+2026-11-22 12:14:49,821 | INFO | campushub | Execution time for add_course: 0.001379 seconds
+2026-11-22 12:14:49,822 | INFO | campushub | Function Completed: add_course
+2026-11-22 12:14:49,822 | INFO | campushub | Function Started: update_course
+2026-11-22 12:14:49,824 | INFO | campushub | Course Updated: CS001
+2026-11-22 12:14:49,824 | INFO | campushub | Execution time for update_course: 0.002207 seconds
+2026-11-22 12:14:49,824 | INFO | campushub | Function Completed: update_course
+2026-11-22 12:14:49,824 | INFO | campushub | Function Started: remove_course
+2026-11-22 12:14:49,826 | INFO | campushub | Course Deleted: CS001
+2026-11-22 12:14:49,826 | INFO | campushub | Execution time for remove_course: 0.001770 seconds
+2026-11-22 12:14:49,826 | INFO | campushub | Function Completed: remove_course
+2026-11-22 12:14:49,826 | INFO | campushub | Function Started: get_course
+2026-11-22 12:14:49,826 | INFO | campushub | Execution time for get_course: 0.000395 seconds
+2026-11-22 12:14:49,826 | INFO | campushub | Function Completed: get_course
+2026-11-22 12:14:49,829 | INFO | campushub | Function Started: add_student
+2026-11-22 12:14:49,831 | INFO | campushub | Student Added: ST001
+2026-11-22 12:14:49,831 | INFO | campushub | Execution time for add_student: 0.001195 seconds
+2026-11-22 12:14:49,831 | INFO | campushub | Function Completed: add_student
+2026-11-22 12:14:49,831 | INFO | campushub | Function Started: add_course
+2026-11-22 12:14:49,832 | INFO | campushub | Course Added: CS001
+2026-11-22 12:14:49,832 | INFO | campushub | Execution time for add_course: 0.001161 seconds
+2026-11-22 12:14:49,832 | INFO | campushub | Function Completed: add_course
+2026-11-22 12:14:49,833 | INFO | campushub | Function Started: enroll_student
+2026-11-22 12:14:49,834 | INFO | campushub | Enrollment Created: EN001
+2026-11-22 12:14:49,834 | INFO | campushub | Execution time for enroll_student: 0.001424 seconds
+2026-11-22 12:14:49,834 | INFO | campushub | Function Completed: enroll_student
+2026-11-22 12:14:49,834 | INFO | campushub | Function Started: get_enrollment
+2026-11-22 12:14:49,835 | INFO | campushub | Execution time for get_enrollment: 0.000611 seconds
+2026-11-22 12:14:49,835 | INFO | campushub | Function Completed: get_enrollment
+2026-11-22 12:14:49,835 | INFO | campushub | Function Started: remove_enrollment
+2026-11-22 12:14:49,836 | INFO | campushub | Enrollment Deleted: EN001
+2026-11-22 12:14:49,836 | INFO | campushub | Execution time for remove_enrollment: 0.000710 seconds
+2026-11-22 12:14:49,836 | INFO | campushub | Function Completed: remove_enrollment
+2026-11-22 12:14:49,836 | INFO | campushub | Function Started: get_enrollment
+2026-11-22 12:14:49,836 | INFO | campushub | Execution time for get_enrollment: 0.000246 seconds
+2026-11-22 12:14:49,836 | INFO | campushub | Function Completed: get_enrollment
+2026-11-22 12:14:49,840 | INFO | campushub | Function Started: add_faculty
+2026-11-22 12:14:49,841 | INFO | campushub | Faculty Added: FC001
+2026-11-22 12:14:49,841 | INFO | campushub | Execution time for add_faculty: 0.001284 seconds
+2026-11-22 12:14:49,841 | INFO | campushub | Function Completed: add_faculty
+2026-11-22 12:14:49,841 | INFO | campushub | Function Started: update_faculty
+2026-11-22 12:14:49,842 | INFO | campushub | Faculty Updated: FC001
+2026-11-22 12:14:49,842 | INFO | campushub | Execution time for update_faculty: 0.001321 seconds
+2026-11-22 12:14:49,842 | INFO | campushub | Function Completed: update_faculty
+2026-11-22 12:14:49,842 | INFO | campushub | Function Started: remove_faculty
+2026-11-22 12:14:49,843 | INFO | campushub | Faculty Deleted: FC001
+2026-11-22 12:14:49,843 | INFO | campushub | Execution time for remove_faculty: 0.000695 seconds
+2026-11-22 12:14:49,843 | INFO | campushub | Function Completed: remove_faculty
+2026-11-22 12:14:49,843 | INFO | campushub | Function Started: get_faculty
+2026-11-22 12:14:49,844 | INFO | campushub | Execution time for get_faculty: 0.000241 seconds
+2026-11-22 12:14:49,844 | INFO | campushub | Function Completed: get_faculty
+2026-11-22 12:14:49,846 | INFO | campushub | Function Started: add_student
+2026-11-22 12:14:49,847 | INFO | campushub | Student Added: ST001
+2026-11-22 12:14:49,847 | INFO | campushub | Execution time for add_student: 0.001080 seconds
+2026-11-22 12:14:49,847 | INFO | campushub | Function Completed: add_student
+2026-11-22 12:14:49,847 | INFO | campushub | Function Started: get_student
+2026-11-22 12:14:49,848 | INFO | campushub | Execution time for get_student: 0.000554 seconds
+2026-11-22 12:14:49,848 | INFO | campushub | Function Completed: get_student
+2026-11-22 12:14:49,848 | INFO | campushub | Function Started: update_student
+2026-11-22 12:14:49,849 | INFO | campushub | Student Updated: ST001
+2026-11-22 12:14:49,849 | INFO | campushub | Execution time for update_student: 0.001044 seconds
+2026-11-22 12:14:49,849 | INFO | campushub | Function Completed: update_student
+2026-11-22 12:14:49,849 | INFO | campushub | Function Started: remove_student
+2026-11-22 12:14:49,851 | INFO | campushub | Student Deleted: ST001
+2026-11-22 12:14:49,851 | INFO | campushub | Execution time for remove_student: 0.001316 seconds
+2026-11-22 12:14:49,851 | INFO | campushub | Function Completed: remove_student
+2026-11-22 12:14:49,851 | INFO | campushub | Function Started: get_student
+2026-11-22 12:14:49,851 | INFO | campushub | Execution time for get_student: 0.000274 seconds
+2026-11-22 12:14:49,851 | INFO | campushub | Function Completed: get_student
+2026-11-22 12:14:49,854 | INFO | campushub | Function Started: add_student
+2026-11-22 12:14:49,855 | INFO | campushub | Student Added: ST001
+2026-11-22 12:14:49,855 | INFO | campushub | Execution time for add_student: 0.001180 seconds
+2026-11-22 12:14:49,855 | INFO | campushub | Function Completed: add_student
+2026-11-22 12:14:49,855 | INFO | campushub | Function Started: add_student
+2026-11-22 12:14:49,856 | INFO | campushub | Student Added: ST002
+2026-11-22 12:14:49,856 | INFO | campushub | Execution time for add_student: 0.001030 seconds
+2026-11-22 12:14:49,856 | INFO | campushub | Function Completed: add_student
+2026-11-22 12:14:49,856 | INFO | campushub | Function Started: list_students
+2026-11-22 12:14:49,856 | INFO | campushub | Execution time for list_students: 0.000282 seconds
+2026-11-22 12:14:49,856 | INFO | campushub | Function Completed: list_students
+2026-11-22 12:14:49,856 | INFO | campushub | Function Started: list_students
+2026-11-22 12:14:49,857 | INFO | campushub | Execution time for list_students: 0.000200 seconds
+2026-11-22 12:14:49,857 | INFO | campushub | Function Completed: list_students
+2026-11-22 12:15:18,433 | INFO | campushub | Function Started: add_student
+2026-11-22 12:15:18,435 | INFO | campushub | Student Added: ST001
+2026-11-22 12:15:18,435 | INFO | campushub | Execution time for add_student: 0.002540 seconds
+2026-11-22 12:15:18,435 | INFO | campushub | Function Completed: add_student
+2026-11-22 12:15:18,438 | INFO | campushub | Function Started: get_student
+2026-11-22 12:15:18,439 | INFO | campushub | Execution time for get_student: 0.000742 seconds
+2026-11-22 12:15:18,439 | INFO | campushub | Function Completed: get_student
+2026-11-22 12:15:18,443 | INFO | campushub | Function Started: add_course
+2026-11-22 12:15:18,445 | INFO | campushub | Course Added: CS001
+2026-11-22 12:15:18,445 | INFO | campushub | Execution time for add_course: 0.001856 seconds
+2026-11-22 12:15:18,445 | INFO | campushub | Function Completed: add_course
+2026-11-22 12:15:18,445 | INFO | campushub | Function Started: update_course
+2026-11-22 12:15:18,447 | INFO | campushub | Course Updated: CS001
+2026-11-22 12:15:18,447 | INFO | campushub | Execution time for update_course: 0.002043 seconds
+2026-11-22 12:15:18,447 | INFO | campushub | Function Completed: update_course
+2026-11-22 12:15:18,448 | INFO | campushub | Function Started: remove_course
+2026-11-22 12:15:18,450 | INFO | campushub | Course Deleted: CS001
+2026-11-22 12:15:18,450 | INFO | campushub | Execution time for remove_course: 0.002266 seconds
+2026-11-22 12:15:18,450 | INFO | campushub | Function Completed: remove_course
+2026-11-22 12:15:18,450 | INFO | campushub | Function Started: get_course
+2026-11-22 12:15:18,450 | INFO | campushub | Execution time for get_course: 0.000271 seconds
+2026-11-22 12:15:18,450 | INFO | campushub | Function Completed: get_course
+2026-11-22 12:15:18,453 | INFO | campushub | Function Started: add_student
+2026-11-22 12:15:18,455 | INFO | campushub | Student Added: ST001
+2026-11-22 12:15:18,455 | INFO | campushub | Execution time for add_student: 0.001153 seconds
+2026-11-22 12:15:18,455 | INFO | campushub | Function Completed: add_student
+2026-11-22 12:15:18,455 | INFO | campushub | Function Started: add_course
+2026-11-22 12:15:18,456 | INFO | campushub | Course Added: CS001
+2026-11-22 12:15:18,456 | INFO | campushub | Execution time for add_course: 0.001011 seconds
+2026-11-22 12:15:18,456 | INFO | campushub | Function Completed: add_course
+2026-11-22 12:15:18,457 | INFO | campushub | Function Started: enroll_student
+2026-11-22 12:15:18,458 | INFO | campushub | Enrollment Created: EN001
+2026-11-22 12:15:18,458 | INFO | campushub | Execution time for enroll_student: 0.001295 seconds
+2026-11-22 12:15:18,458 | INFO | campushub | Function Completed: enroll_student
+2026-11-22 12:15:18,458 | INFO | campushub | Function Started: get_enrollment
+2026-11-22 12:15:18,459 | INFO | campushub | Execution time for get_enrollment: 0.000932 seconds
+2026-11-22 12:15:18,459 | INFO | campushub | Function Completed: get_enrollment
+2026-11-22 12:15:18,459 | INFO | campushub | Function Started: remove_enrollment
+2026-11-22 12:15:18,460 | INFO | campushub | Enrollment Deleted: EN001
+2026-11-22 12:15:18,460 | INFO | campushub | Execution time for remove_enrollment: 0.000756 seconds
+2026-11-22 12:15:18,460 | INFO | campushub | Function Completed: remove_enrollment
+2026-11-22 12:15:18,460 | INFO | campushub | Function Started: get_enrollment
+2026-11-22 12:15:18,460 | INFO | campushub | Execution time for get_enrollment: 0.000240 seconds
+2026-11-22 12:15:18,460 | INFO | campushub | Function Completed: get_enrollment
+2026-11-22 12:15:18,463 | INFO | campushub | Function Started: add_faculty
+2026-11-22 12:15:18,464 | INFO | campushub | Faculty Added: FC001
+2026-11-22 12:15:18,465 | INFO | campushub | Execution time for add_faculty: 0.001245 seconds
+2026-11-22 12:15:18,465 | INFO | campushub | Function Completed: add_faculty
+2026-11-22 12:15:18,465 | INFO | campushub | Function Started: update_faculty
+2026-11-22 12:15:18,466 | INFO | campushub | Faculty Updated: FC001
+2026-11-22 12:15:18,466 | INFO | campushub | Execution time for update_faculty: 0.001419 seconds
+2026-11-22 12:15:18,466 | INFO | campushub | Function Completed: update_faculty
+2026-11-22 12:15:18,466 | INFO | campushub | Function Started: remove_faculty
+2026-11-22 12:15:18,467 | INFO | campushub | Faculty Deleted: FC001
+2026-11-22 12:15:18,467 | INFO | campushub | Execution time for remove_faculty: 0.000610 seconds
+2026-11-22 12:15:18,467 | INFO | campushub | Function Completed: remove_faculty
+2026-11-22 12:15:18,467 | INFO | campushub | Function Started: get_faculty
+2026-11-22 12:15:18,467 | INFO | campushub | Execution time for get_faculty: 0.000231 seconds
+2026-11-22 12:15:18,467 | INFO | campushub | Function Completed: get_faculty
+2026-11-22 12:15:18,470 | INFO | campushub | Function Started: add_student
+2026-11-22 12:15:18,471 | INFO | campushub | Student Added: ST001
+2026-11-22 12:15:18,471 | INFO | campushub | Execution time for add_student: 0.001104 seconds
+2026-11-22 12:15:18,471 | INFO | campushub | Function Completed: add_student
+2026-11-22 12:15:18,471 | INFO | campushub | Function Started: get_student
+2026-11-22 12:15:18,472 | INFO | campushub | Execution time for get_student: 0.000569 seconds
+2026-11-22 12:15:18,472 | INFO | campushub | Function Completed: get_student
+2026-11-22 12:15:18,472 | INFO | campushub | Function Started: update_student
+2026-11-22 12:15:18,473 | INFO | campushub | Student Updated: ST001
+2026-11-22 12:15:18,473 | INFO | campushub | Execution time for update_student: 0.001066 seconds
+2026-11-22 12:15:18,473 | INFO | campushub | Function Completed: update_student
+2026-11-22 12:15:18,473 | INFO | campushub | Function Started: remove_student
+2026-11-22 12:15:18,478 | INFO | campushub | Student Deleted: ST001
+2026-11-22 12:15:18,478 | INFO | campushub | Execution time for remove_student: 0.004919 seconds
+2026-11-22 12:15:18,478 | INFO | campushub | Function Completed: remove_student
+2026-11-22 12:15:18,478 | INFO | campushub | Function Started: get_student
+2026-11-22 12:15:18,478 | INFO | campushub | Execution time for get_student: 0.000274 seconds
+2026-11-22 12:15:18,478 | INFO | campushub | Function Completed: get_student
+2026-11-22 12:15:18,481 | INFO | campushub | Function Started: add_student
+2026-11-22 12:15:18,482 | INFO | campushub | Student Added: ST001
+2026-11-22 12:15:18,482 | INFO | campushub | Execution time for add_student: 0.001128 seconds
+2026-11-22 12:15:18,483 | INFO | campushub | Function Completed: add_student
+2026-11-22 12:15:18,483 | INFO | campushub | Function Started: add_student
+2026-11-22 12:15:18,483 | INFO | campushub | Student Added: ST002
+2026-11-22 12:15:18,483 | INFO | campushub | Execution time for add_student: 0.000644 seconds
+2026-11-22 12:15:18,483 | INFO | campushub | Function Completed: add_student
+2026-11-22 12:15:18,483 | INFO | campushub | Function Started: list_students
+2026-11-22 12:15:18,484 | INFO | campushub | Execution time for list_students: 0.000233 seconds
+2026-11-22 12:15:18,484 | INFO | campushub | Function Completed: list_students
+2026-11-22 12:15:18,484 | INFO | campushub | Function Started: list_students
+2026-11-22 12:15:18,484 | INFO | campushub | Execution time for list_students: 0.000235 seconds
+2026-11-22 12:15:18,484 | INFO | campushub | Function Completed: list_students
+2026-11-22 12:15:30,338 | INFO | campushub | Function Started: list_students
+2026-11-22 12:15:30,339 | INFO | campushub | Execution time for list_students: 0.001000 seconds
+2026-11-22 12:15:30,339 | INFO | campushub | Function Completed: list_students
+2026-11-22 12:15:30,340 | INFO | campushub | Function Started: list_faculty
+2026-11-22 12:15:30,340 | INFO | campushub | Execution time for list_faculty: 0.000488 seconds
+2026-11-22 12:15:30,340 | INFO | campushub | Function Completed: list_faculty
+2026-11-22 12:15:30,341 | INFO | campushub | Function Started: list_courses
+2026-11-22 12:15:30,341 | INFO | campushub | Execution time for list_courses: 0.000427 seconds
+2026-11-22 12:15:30,341 | INFO | campushub | Function Completed: list_courses
+2026-11-22 12:15:30,341 | INFO | campushub | Function Started: list_enrollments
+2026-11-22 12:15:30,342 | INFO | campushub | Execution time for list_enrollments: 0.000363 seconds
+2026-11-22 12:15:30,342 | INFO | campushub | Function Completed: list_enrollments
+2026-11-22 12:15:30,342 | INFO | campushub | Function Started: list_students
+2026-11-22 12:15:30,343 | INFO | campushub | Execution time for list_students: 0.000435 seconds
+2026-11-22 12:15:30,343 | INFO | campushub | Function Completed: list_students
+2026-11-22 12:15:30,343 | INFO | campushub | Function Started: list_faculty
+2026-11-22 12:15:30,344 | INFO | campushub | Execution time for list_faculty: 0.000406 seconds
+2026-11-22 12:15:30,344 | INFO | campushub | Function Completed: list_faculty
+2026-11-22 12:15:30,344 | INFO | campushub | Function Started: list_courses
+2026-11-22 12:15:30,344 | INFO | campushub | Execution time for list_courses: 0.000438 seconds
+2026-11-22 12:15:30,345 | INFO | campushub | Function Completed: list_courses
+2026-11-22 12:15:30,346 | INFO | campushub | Function Started: list_students
+2026-11-22 12:15:30,346 | INFO | campushub | Function Started: list_faculty
+2026-11-22 12:15:30,347 | INFO | campushub | Function Started: list_courses
+2026-11-22 12:15:30,347 | INFO | campushub | Execution time for list_students: 0.001421 seconds
+2026-11-22 12:15:30,348 | INFO | campushub | Execution time for list_faculty: 0.001553 seconds
+2026-11-22 12:15:30,348 | INFO | campushub | Function Completed: list_students
+2026-11-22 12:15:30,348 | INFO | campushub | Execution time for list_courses: 0.001007 seconds
+2026-11-22 12:15:30,348 | INFO | campushub | Function Completed: list_faculty
+2026-11-22 12:15:30,348 | INFO | campushub | Function Completed: list_courses
+2026-11-22 12:15:32,178 | INFO | campushub | Function Started: add_student
+2026-11-22 12:15:32,180 | INFO | campushub | Student Added: ST001
+2026-11-22 12:15:32,180 | INFO | campushub | Execution time for add_student: 0.002418 seconds
+2026-11-22 12:15:32,180 | INFO | campushub | Function Completed: add_student
+2026-11-22 12:15:32,182 | INFO | campushub | Function Started: get_student
+2026-11-22 12:15:32,183 | INFO | campushub | Execution time for get_student: 0.000725 seconds
+2026-11-22 12:15:32,183 | INFO | campushub | Function Completed: get_student
+2026-11-22 12:15:32,187 | INFO | campushub | Function Started: add_course
+2026-11-22 12:15:32,189 | INFO | campushub | Course Added: CS001
+2026-11-22 12:15:32,189 | INFO | campushub | Execution time for add_course: 0.001818 seconds
+2026-11-22 12:15:32,189 | INFO | campushub | Function Completed: add_course
+2026-11-22 12:15:32,189 | INFO | campushub | Function Started: update_course
+2026-11-22 12:15:32,192 | INFO | campushub | Course Updated: CS001
+2026-11-22 12:15:32,192 | INFO | campushub | Execution time for update_course: 0.002453 seconds
+2026-11-22 12:15:32,192 | INFO | campushub | Function Completed: update_course
+2026-11-22 12:15:32,192 | INFO | campushub | Function Started: remove_course
+2026-11-22 12:15:32,194 | INFO | campushub | Course Deleted: CS001
+2026-11-22 12:15:32,194 | INFO | campushub | Execution time for remove_course: 0.002233 seconds
+2026-11-22 12:15:32,194 | INFO | campushub | Function Completed: remove_course
+2026-11-22 12:15:32,194 | INFO | campushub | Function Started: get_course
+2026-11-22 12:15:32,195 | INFO | campushub | Execution time for get_course: 0.000305 seconds
+2026-11-22 12:15:32,195 | INFO | campushub | Function Completed: get_course
+2026-11-22 12:15:32,198 | INFO | campushub | Function Started: add_student
+2026-11-22 12:15:32,200 | INFO | campushub | Student Added: ST001
+2026-11-22 12:15:32,200 | INFO | campushub | Execution time for add_student: 0.001336 seconds
+2026-11-22 12:15:32,200 | INFO | campushub | Function Completed: add_student
+2026-11-22 12:15:32,200 | INFO | campushub | Function Started: add_course
+2026-11-22 12:15:32,202 | INFO | campushub | Course Added: CS001
+2026-11-22 12:15:32,202 | INFO | campushub | Execution time for add_course: 0.001194 seconds
+2026-11-22 12:15:32,202 | INFO | campushub | Function Completed: add_course
+2026-11-22 12:15:32,202 | INFO | campushub | Function Started: enroll_student
+2026-11-22 12:15:32,204 | INFO | campushub | Enrollment Created: EN001
+2026-11-22 12:15:32,204 | INFO | campushub | Execution time for enroll_student: 0.001434 seconds
+2026-11-22 12:15:32,204 | INFO | campushub | Function Completed: enroll_student
+2026-11-22 12:15:32,204 | INFO | campushub | Function Started: get_enrollment
+2026-11-22 12:15:32,205 | INFO | campushub | Execution time for get_enrollment: 0.000899 seconds
+2026-11-22 12:15:32,205 | INFO | campushub | Function Completed: get_enrollment
+2026-11-22 12:15:32,205 | INFO | campushub | Function Started: remove_enrollment
+2026-11-22 12:15:32,206 | INFO | campushub | Enrollment Deleted: EN001
+2026-11-22 12:15:32,206 | INFO | campushub | Execution time for remove_enrollment: 0.000982 seconds
+2026-11-22 12:15:32,206 | INFO | campushub | Function Completed: remove_enrollment
+2026-11-22 12:15:32,206 | INFO | campushub | Function Started: get_enrollment
+2026-11-22 12:15:32,206 | INFO | campushub | Execution time for get_enrollment: 0.000262 seconds
+2026-11-22 12:15:32,206 | INFO | campushub | Function Completed: get_enrollment
+2026-11-22 12:15:32,210 | INFO | campushub | Function Started: add_faculty
+2026-11-22 12:15:32,211 | INFO | campushub | Faculty Added: FC001
+2026-11-22 12:15:32,211 | INFO | campushub | Execution time for add_faculty: 0.001635 seconds
+2026-11-22 12:15:32,211 | INFO | campushub | Function Completed: add_faculty
+2026-11-22 12:15:32,211 | INFO | campushub | Function Started: update_faculty
+2026-11-22 12:15:32,213 | INFO | campushub | Faculty Updated: FC001
+2026-11-22 12:15:32,213 | INFO | campushub | Execution time for update_faculty: 0.001596 seconds
+2026-11-22 12:15:32,213 | INFO | campushub | Function Completed: update_faculty
+2026-11-22 12:15:32,213 | INFO | campushub | Function Started: remove_faculty
+2026-11-22 12:15:32,214 | INFO | campushub | Faculty Deleted: FC001
+2026-11-22 12:15:32,214 | INFO | campushub | Execution time for remove_faculty: 0.000803 seconds
+2026-11-22 12:15:32,214 | INFO | campushub | Function Completed: remove_faculty
+2026-11-22 12:15:32,214 | INFO | campushub | Function Started: get_faculty
+2026-11-22 12:15:32,214 | INFO | campushub | Execution time for get_faculty: 0.000269 seconds
+2026-11-22 12:15:32,214 | INFO | campushub | Function Completed: get_faculty
+2026-11-22 12:15:32,217 | INFO | campushub | Function Started: add_student
+2026-11-22 12:15:32,218 | INFO | campushub | Student Added: ST001
+2026-11-22 12:15:32,219 | INFO | campushub | Execution time for add_student: 0.001293 seconds
+2026-11-22 12:15:32,219 | INFO | campushub | Function Completed: add_student
+2026-11-22 12:15:32,219 | INFO | campushub | Function Started: get_student
+2026-11-22 12:15:32,219 | INFO | campushub | Execution time for get_student: 0.000671 seconds
+2026-11-22 12:15:32,219 | INFO | campushub | Function Completed: get_student
+2026-11-22 12:15:32,219 | INFO | campushub | Function Started: update_student
+2026-11-22 12:15:32,220 | INFO | campushub | Student Updated: ST001
+2026-11-22 12:15:32,221 | INFO | campushub | Execution time for update_student: 0.001109 seconds
+2026-11-22 12:15:32,221 | INFO | campushub | Function Completed: update_student
+2026-11-22 12:15:32,221 | INFO | campushub | Function Started: remove_student
+2026-11-22 12:15:32,225 | INFO | campushub | Student Deleted: ST001
+2026-11-22 12:15:32,226 | INFO | campushub | Execution time for remove_student: 0.004946 seconds
+2026-11-22 12:15:32,226 | INFO | campushub | Function Completed: remove_student
+2026-11-22 12:15:32,226 | INFO | campushub | Function Started: get_student
+2026-11-22 12:15:32,226 | INFO | campushub | Execution time for get_student: 0.000299 seconds
+2026-11-22 12:15:32,226 | INFO | campushub | Function Completed: get_student
+2026-11-22 12:15:32,229 | INFO | campushub | Function Started: add_student
+2026-11-22 12:15:32,230 | INFO | campushub | Student Added: ST001
+2026-11-22 12:15:32,230 | INFO | campushub | Execution time for add_student: 0.001115 seconds
+2026-11-22 12:15:32,230 | INFO | campushub | Function Completed: add_student
+2026-11-22 12:15:32,230 | INFO | campushub | Function Started: add_student
+2026-11-22 12:15:32,231 | INFO | campushub | Student Added: ST002
+2026-11-22 12:15:32,231 | INFO | campushub | Execution time for add_student: 0.000622 seconds
+2026-11-22 12:15:32,231 | INFO | campushub | Function Completed: add_student
+2026-11-22 12:15:32,231 | INFO | campushub | Function Started: list_students
+2026-11-22 12:15:32,231 | INFO | campushub | Execution time for list_students: 0.000274 seconds
+2026-11-22 12:15:32,231 | INFO | campushub | Function Completed: list_students
+2026-11-22 12:15:32,231 | INFO | campushub | Function Started: list_students
+2026-11-22 12:15:32,231 | INFO | campushub | Execution time for list_students: 0.000209 seconds
+2026-11-22 12:15:32,231 | INFO | campushub | Function Completed: list_students
+2026-11-22 12:15:55,562 | INFO | campushub | Function Started: add_student
+2026-11-22 12:15:55,565 | INFO | campushub | Student Added: ST001
+2026-11-22 12:15:55,565 | INFO | campushub | Execution time for add_student: 0.002617 seconds
+2026-11-22 12:15:55,565 | INFO | campushub | Function Completed: add_student
+2026-11-22 12:15:55,568 | INFO | campushub | Function Started: get_student
+2026-11-22 12:15:55,568 | INFO | campushub | Execution time for get_student: 0.000738 seconds
+2026-11-22 12:15:55,568 | INFO | campushub | Function Completed: get_student
+2026-11-22 12:15:55,573 | INFO | campushub | Function Started: add_course
+2026-11-22 12:15:55,575 | INFO | campushub | Course Added: CS001
+2026-11-22 12:15:55,575 | INFO | campushub | Execution time for add_course: 0.001863 seconds
+2026-11-22 12:15:55,575 | INFO | campushub | Function Completed: add_course
+2026-11-22 12:15:55,575 | INFO | campushub | Function Started: update_course
+2026-11-22 12:15:55,577 | INFO | campushub | Course Updated: CS001
+2026-11-22 12:15:55,577 | INFO | campushub | Execution time for update_course: 0.002514 seconds
+2026-11-22 12:15:55,577 | INFO | campushub | Function Completed: update_course
+2026-11-22 12:15:55,577 | INFO | campushub | Function Started: remove_course
+2026-11-22 12:15:55,579 | INFO | campushub | Course Deleted: CS001
+2026-11-22 12:15:55,580 | INFO | campushub | Execution time for remove_course: 0.001989 seconds
+2026-11-22 12:15:55,580 | INFO | campushub | Function Completed: remove_course
+2026-11-22 12:15:55,580 | INFO | campushub | Function Started: get_course
+2026-11-22 12:15:55,580 | INFO | campushub | Execution time for get_course: 0.000364 seconds
+2026-11-22 12:15:55,580 | INFO | campushub | Function Completed: get_course
+2026-11-22 12:15:55,583 | INFO | campushub | Function Started: add_student
+2026-11-22 12:15:55,584 | INFO | campushub | Student Added: ST001
+2026-11-22 12:15:55,584 | INFO | campushub | Execution time for add_student: 0.001299 seconds
+2026-11-22 12:15:55,585 | INFO | campushub | Function Completed: add_student
+2026-11-22 12:15:55,585 | INFO | campushub | Function Started: add_course
+2026-11-22 12:15:55,586 | INFO | campushub | Course Added: CS001
+2026-11-22 12:15:55,586 | INFO | campushub | Execution time for add_course: 0.001189 seconds
+2026-11-22 12:15:55,587 | INFO | campushub | Function Completed: add_course
+2026-11-22 12:15:55,587 | INFO | campushub | Function Started: enroll_student
+2026-11-22 12:15:55,591 | INFO | campushub | Enrollment Created: EN001
+2026-11-22 12:15:55,591 | INFO | campushub | Execution time for enroll_student: 0.003544 seconds
+2026-11-22 12:15:55,591 | INFO | campushub | Function Completed: enroll_student
+2026-11-22 12:15:55,591 | INFO | campushub | Function Started: get_enrollment
+2026-11-22 12:15:55,592 | INFO | campushub | Execution time for get_enrollment: 0.000648 seconds
+2026-11-22 12:15:55,592 | INFO | campushub | Function Completed: get_enrollment
+2026-11-22 12:15:55,592 | INFO | campushub | Function Started: remove_enrollment
+2026-11-22 12:15:55,593 | INFO | campushub | Enrollment Deleted: EN001
+2026-11-22 12:15:55,593 | INFO | campushub | Execution time for remove_enrollment: 0.000867 seconds
+2026-11-22 12:15:55,593 | INFO | campushub | Function Completed: remove_enrollment
+2026-11-22 12:15:55,593 | INFO | campushub | Function Started: get_enrollment
+2026-11-22 12:15:55,593 | INFO | campushub | Execution time for get_enrollment: 0.000312 seconds
+2026-11-22 12:15:55,593 | INFO | campushub | Function Completed: get_enrollment
+2026-11-22 12:15:55,596 | INFO | campushub | Function Started: add_faculty
+2026-11-22 12:15:55,598 | INFO | campushub | Faculty Added: FC001
+2026-11-22 12:15:55,598 | INFO | campushub | Execution time for add_faculty: 0.001642 seconds
+2026-11-22 12:15:55,598 | INFO | campushub | Function Completed: add_faculty
+2026-11-22 12:15:55,598 | INFO | campushub | Function Started: update_faculty
+2026-11-22 12:15:55,600 | INFO | campushub | Faculty Updated: FC001
+2026-11-22 12:15:55,600 | INFO | campushub | Execution time for update_faculty: 0.002046 seconds
+2026-11-22 12:15:55,600 | INFO | campushub | Function Completed: update_faculty
+2026-11-22 12:15:55,600 | INFO | campushub | Function Started: remove_faculty
+2026-11-22 12:15:55,601 | INFO | campushub | Faculty Deleted: FC001
+2026-11-22 12:15:55,601 | INFO | campushub | Execution time for remove_faculty: 0.000941 seconds
+2026-11-22 12:15:55,601 | INFO | campushub | Function Completed: remove_faculty
+2026-11-22 12:15:55,601 | INFO | campushub | Function Started: get_faculty
+2026-11-22 12:15:55,602 | INFO | campushub | Execution time for get_faculty: 0.000272 seconds
+2026-11-22 12:15:55,602 | INFO | campushub | Function Completed: get_faculty
+2026-11-22 12:15:55,605 | INFO | campushub | Function Started: add_student
+2026-11-22 12:15:55,611 | INFO | campushub | Student Added: ST001
+2026-11-22 12:15:55,611 | INFO | campushub | Execution time for add_student: 0.005309 seconds
+2026-11-22 12:15:55,611 | INFO | campushub | Function Completed: add_student
+2026-11-22 12:15:55,611 | INFO | campushub | Function Started: get_student
+2026-11-22 12:15:55,611 | INFO | campushub | Execution time for get_student: 0.000601 seconds
+2026-11-22 12:15:55,611 | INFO | campushub | Function Completed: get_student
+2026-11-22 12:15:55,611 | INFO | campushub | Function Started: update_student
+2026-11-22 12:15:55,613 | INFO | campushub | Student Updated: ST001
+2026-11-22 12:15:55,613 | INFO | campushub | Execution time for update_student: 0.001774 seconds
+2026-11-22 12:15:55,613 | INFO | campushub | Function Completed: update_student
+2026-11-22 12:15:55,613 | INFO | campushub | Function Started: remove_student
+2026-11-22 12:15:55,615 | INFO | campushub | Student Deleted: ST001
+2026-11-22 12:15:55,615 | INFO | campushub | Execution time for remove_student: 0.001352 seconds
+2026-11-22 12:15:55,615 | INFO | campushub | Function Completed: remove_student
+2026-11-22 12:15:55,615 | INFO | campushub | Function Started: get_student
+2026-11-22 12:15:55,615 | INFO | campushub | Execution time for get_student: 0.000623 seconds
+2026-11-22 12:15:55,616 | INFO | campushub | Function Completed: get_student
+2026-11-22 12:15:55,619 | INFO | campushub | Function Started: add_student
+2026-11-22 12:15:55,620 | INFO | campushub | Student Added: ST001
+2026-11-22 12:15:55,620 | INFO | campushub | Execution time for add_student: 0.001247 seconds
+2026-11-22 12:15:55,620 | INFO | campushub | Function Completed: add_student
+2026-11-22 12:15:55,620 | INFO | campushub | Function Started: add_student
+2026-11-22 12:15:55,621 | INFO | campushub | Student Added: ST002
+2026-11-22 12:15:55,621 | INFO | campushub | Execution time for add_student: 0.000632 seconds
+2026-11-22 12:15:55,621 | INFO | campushub | Function Completed: add_student
+2026-11-22 12:15:55,621 | INFO | campushub | Function Started: list_students
+2026-11-22 12:15:55,621 | INFO | campushub | Execution time for list_students: 0.000307 seconds
+2026-11-22 12:15:55,621 | INFO | campushub | Function Completed: list_students
+2026-11-22 12:15:55,621 | INFO | campushub | Function Started: list_students
+2026-11-22 12:15:55,621 | INFO | campushub | Execution time for list_students: 0.000207 seconds
+2026-11-22 12:15:55,621 | INFO | campushub | Function Completed: list_students
+2026-11-22 12:16:00,960 | INFO | campushub | Function Started: list_students
+2026-11-22 12:16:00,961 | INFO | campushub | Execution time for list_students: 0.000374 seconds
+2026-11-22 12:16:00,962 | INFO | campushub | Function Completed: list_students
+2026-11-22 12:16:00,962 | INFO | campushub | Saved 2 record(s) to students.json
+2026-11-22 12:16:00,962 | INFO | campushub | Function Started: list_faculty
+2026-11-22 12:16:00,962 | INFO | campushub | Execution time for list_faculty: 0.000315 seconds
+2026-11-22 12:16:00,963 | INFO | campushub | Function Completed: list_faculty
+2026-11-22 12:16:00,963 | INFO | campushub | Saved 1 record(s) to faculty.json
+2026-11-22 12:16:00,963 | INFO | campushub | Function Started: list_courses
+2026-11-22 12:16:00,963 | INFO | campushub | Execution time for list_courses: 0.000315 seconds
+2026-11-22 12:16:00,963 | INFO | campushub | Function Completed: list_courses
+2026-11-22 12:16:00,963 | INFO | campushub | Saved 2 record(s) to courses.json
+2026-11-22 12:16:00,963 | INFO | campushub | Function Started: list_enrollments
+2026-11-22 12:16:00,963 | INFO | campushub | Execution time for list_enrollments: 0.000225 seconds
+2026-11-22 12:16:00,963 | INFO | campushub | Function Completed: list_enrollments
+2026-11-22 12:16:00,964 | INFO | campushub | Saved 1 record(s) to enrollments.json
+2026-11-30 07:02:38,987 | INFO | campushub | Function Started: add_student
+2026-11-30 07:02:38,990 | INFO | campushub | Student Added: ST001
+2026-11-30 07:02:38,990 | INFO | campushub | Execution time for add_student: 0.002642 seconds
+2026-11-30 07:02:38,990 | INFO | campushub | Function Completed: add_student
+2026-11-30 07:02:38,993 | INFO | campushub | Function Started: get_student
+2026-11-30 07:02:38,994 | INFO | campushub | Execution time for get_student: 0.000768 seconds
+2026-11-30 07:02:38,994 | INFO | campushub | Function Completed: get_student
+2026-11-30 07:02:38,998 | INFO | campushub | Function Started: add_course
+2026-11-30 07:02:39,000 | INFO | campushub | Course Added: CS001
+2026-11-30 07:02:39,000 | INFO | campushub | Execution time for add_course: 0.001922 seconds
+2026-11-30 07:02:39,000 | INFO | campushub | Function Completed: add_course
+2026-11-30 07:02:39,000 | INFO | campushub | Function Started: update_course
+2026-11-30 07:02:39,004 | INFO | campushub | Course Updated: CS001
+2026-11-30 07:02:39,004 | INFO | campushub | Execution time for update_course: 0.003221 seconds
+2026-11-30 07:02:39,004 | INFO | campushub | Function Completed: update_course
+2026-11-30 07:02:39,004 | INFO | campushub | Function Started: remove_course
+2026-11-30 07:02:39,006 | INFO | campushub | Course Deleted: CS001
+2026-11-30 07:02:39,006 | INFO | campushub | Execution time for remove_course: 0.002083 seconds
+2026-11-30 07:02:39,006 | INFO | campushub | Function Completed: remove_course
+2026-11-30 07:02:39,006 | INFO | campushub | Function Started: get_course
+2026-11-30 07:02:39,006 | INFO | campushub | Execution time for get_course: 0.000316 seconds
+2026-11-30 07:02:39,006 | INFO | campushub | Function Completed: get_course
+2026-11-30 07:02:39,010 | INFO | campushub | Function Started: add_student
+2026-11-30 07:02:39,012 | INFO | campushub | Student Added: ST001
+2026-11-30 07:02:39,012 | INFO | campushub | Execution time for add_student: 0.001572 seconds
+2026-11-30 07:02:39,012 | INFO | campushub | Function Completed: add_student
+2026-11-30 07:02:39,012 | INFO | campushub | Function Started: add_course
+2026-11-30 07:02:39,014 | INFO | campushub | Course Added: CS001
+2026-11-30 07:02:39,014 | INFO | campushub | Execution time for add_course: 0.001343 seconds
+2026-11-30 07:02:39,014 | INFO | campushub | Function Completed: add_course
+2026-11-30 07:02:39,014 | INFO | campushub | Function Started: enroll_student
+2026-11-30 07:02:39,021 | INFO | campushub | Enrollment Created: EN001
+2026-11-30 07:02:39,022 | INFO | campushub | Execution time for enroll_student: 0.007128 seconds
+2026-11-30 07:02:39,022 | INFO | campushub | Function Completed: enroll_student
+2026-11-30 07:02:39,022 | INFO | campushub | Function Started: get_enrollment
+2026-11-30 07:02:39,022 | INFO | campushub | Execution time for get_enrollment: 0.000544 seconds
+2026-11-30 07:02:39,022 | INFO | campushub | Function Completed: get_enrollment
+2026-11-30 07:02:39,022 | INFO | campushub | Function Started: remove_enrollment
+2026-11-30 07:02:39,023 | INFO | campushub | Enrollment Deleted: EN001
+2026-11-30 07:02:39,023 | INFO | campushub | Execution time for remove_enrollment: 0.000685 seconds
+2026-11-30 07:02:39,023 | INFO | campushub | Function Completed: remove_enrollment
+2026-11-30 07:02:39,023 | INFO | campushub | Function Started: get_enrollment
+2026-11-30 07:02:39,023 | INFO | campushub | Execution time for get_enrollment: 0.000280 seconds
+2026-11-30 07:02:39,023 | INFO | campushub | Function Completed: get_enrollment
+2026-11-30 07:02:39,027 | INFO | campushub | Function Started: add_faculty
+2026-11-30 07:02:39,029 | INFO | campushub | Faculty Added: FC001
+2026-11-30 07:02:39,029 | INFO | campushub | Execution time for add_faculty: 0.001767 seconds
+2026-11-30 07:02:39,029 | INFO | campushub | Function Completed: add_faculty
+2026-11-30 07:02:39,029 | INFO | campushub | Function Started: update_faculty
+2026-11-30 07:02:39,031 | INFO | campushub | Faculty Updated: FC001
+2026-11-30 07:02:39,031 | INFO | campushub | Execution time for update_faculty: 0.001790 seconds
+2026-11-30 07:02:39,031 | INFO | campushub | Function Completed: update_faculty
+2026-11-30 07:02:39,031 | INFO | campushub | Function Started: remove_faculty
+2026-11-30 07:02:39,031 | INFO | campushub | Faculty Deleted: FC001
+2026-11-30 07:02:39,031 | INFO | campushub | Execution time for remove_faculty: 0.000760 seconds
+2026-11-30 07:02:39,032 | INFO | campushub | Function Completed: remove_faculty
+2026-11-30 07:02:39,032 | INFO | campushub | Function Started: get_faculty
+2026-11-30 07:02:39,032 | INFO | campushub | Execution time for get_faculty: 0.000235 seconds
+2026-11-30 07:02:39,032 | INFO | campushub | Function Completed: get_faculty
+2026-11-30 07:02:39,035 | INFO | campushub | Function Started: add_student
+2026-11-30 07:02:39,036 | INFO | campushub | Student Added: ST001
+2026-11-30 07:02:39,036 | INFO | campushub | Execution time for add_student: 0.001270 seconds
+2026-11-30 07:02:39,036 | INFO | campushub | Function Completed: add_student
+2026-11-30 07:02:39,036 | INFO | campushub | Function Started: get_student
+2026-11-30 07:02:39,037 | INFO | campushub | Execution time for get_student: 0.000663 seconds
+2026-11-30 07:02:39,037 | INFO | campushub | Function Completed: get_student
+2026-11-30 07:02:39,037 | INFO | campushub | Function Started: update_student
+2026-11-30 07:02:39,038 | INFO | campushub | Student Updated: ST001
+2026-11-30 07:02:39,039 | INFO | campushub | Execution time for update_student: 0.001374 seconds
+2026-11-30 07:02:39,039 | INFO | campushub | Function Completed: update_student
+2026-11-30 07:02:39,039 | INFO | campushub | Function Started: remove_student
+2026-11-30 07:02:39,041 | INFO | campushub | Student Deleted: ST001
+2026-11-30 07:02:39,041 | INFO | campushub | Execution time for remove_student: 0.002007 seconds
+2026-11-30 07:02:39,041 | INFO | campushub | Function Completed: remove_student
+2026-11-30 07:02:39,041 | INFO | campushub | Function Started: get_student
+2026-11-30 07:02:39,041 | INFO | campushub | Execution time for get_student: 0.000254 seconds
+2026-11-30 07:02:39,041 | INFO | campushub | Function Completed: get_student
+2026-11-30 07:02:39,044 | INFO | campushub | Function Started: add_student
+2026-11-30 07:02:39,045 | INFO | campushub | Student Added: ST001
+2026-11-30 07:02:39,045 | INFO | campushub | Execution time for add_student: 0.001203 seconds
+2026-11-30 07:02:39,045 | INFO | campushub | Function Completed: add_student
+2026-11-30 07:02:39,045 | INFO | campushub | Function Started: add_student
+2026-11-30 07:02:39,046 | INFO | campushub | Student Added: ST002
+2026-11-30 07:02:39,046 | INFO | campushub | Execution time for add_student: 0.000706 seconds
+2026-11-30 07:02:39,046 | INFO | campushub | Function Completed: add_student
+2026-11-30 07:02:39,046 | INFO | campushub | Function Started: list_students
+2026-11-30 07:02:39,047 | INFO | campushub | Execution time for list_students: 0.000246 seconds
+2026-11-30 07:02:39,047 | INFO | campushub | Function Completed: list_students
+2026-11-30 07:02:39,047 | INFO | campushub | Function Started: list_students
+2026-11-30 07:02:39,047 | INFO | campushub | Execution time for list_students: 0.000202 seconds
+2026-11-30 07:02:39,047 | INFO | campushub | Function Completed: list_students
+2026-11-30 07:05:03,409 | INFO | campushub | Function Started: add_course
+2026-11-30 07:05:03,412 | INFO | campushub | Course Added: CS001
+2026-11-30 07:05:03,412 | INFO | campushub | Execution time for add_course: 0.003289 seconds
+2026-11-30 07:05:03,412 | INFO | campushub | Function Completed: add_course
+2026-11-30 07:05:03,412 | INFO | campushub | Function Started: update_course
+2026-11-30 07:05:03,415 | INFO | campushub | Course Updated: CS001
+2026-11-30 07:05:03,415 | INFO | campushub | Execution time for update_course: 0.002504 seconds
+2026-11-30 07:05:03,415 | INFO | campushub | Function Completed: update_course
+2026-11-30 07:05:03,415 | INFO | campushub | Function Started: remove_course
+2026-11-30 07:05:03,417 | INFO | campushub | Course Deleted: CS001
+2026-11-30 07:05:03,417 | INFO | campushub | Execution time for remove_course: 0.002368 seconds
+2026-11-30 07:05:03,417 | INFO | campushub | Function Completed: remove_course
+2026-11-30 07:05:03,417 | INFO | campushub | Function Started: get_course
+2026-11-30 07:05:03,418 | INFO | campushub | Execution time for get_course: 0.000266 seconds
+2026-11-30 07:05:03,418 | INFO | campushub | Function Completed: get_course
+2026-11-30 07:05:03,422 | INFO | campushub | Function Started: add_student
+2026-11-30 07:05:03,424 | INFO | campushub | Student Added: ST001
+2026-11-30 07:05:03,424 | INFO | campushub | Execution time for add_student: 0.001821 seconds
+2026-11-30 07:05:03,424 | INFO | campushub | Function Completed: add_student
+2026-11-30 07:05:03,425 | INFO | campushub | Function Started: add_course
+2026-11-30 07:05:03,431 | INFO | campushub | Course Added: CS001
+2026-11-30 07:05:03,431 | INFO | campushub | Execution time for add_course: 0.006000 seconds
+2026-11-30 07:05:03,431 | INFO | campushub | Function Completed: add_course
+2026-11-30 07:05:03,432 | INFO | campushub | Function Started: enroll_student
+2026-11-30 07:05:03,434 | INFO | campushub | Enrollment Created: EN001
+2026-11-30 07:05:03,435 | INFO | campushub | Execution time for enroll_student: 0.002602 seconds
+2026-11-30 07:05:03,435 | INFO | campushub | Function Completed: enroll_student
+2026-11-30 07:05:03,435 | INFO | campushub | Function Started: get_enrollment
+2026-11-30 07:05:03,435 | INFO | campushub | Execution time for get_enrollment: 0.000646 seconds
+2026-11-30 07:05:03,435 | INFO | campushub | Function Completed: get_enrollment
+2026-11-30 07:05:03,435 | INFO | campushub | Function Started: remove_enrollment
+2026-11-30 07:05:03,436 | INFO | campushub | Enrollment Deleted: EN001
+2026-11-30 07:05:03,436 | INFO | campushub | Execution time for remove_enrollment: 0.000835 seconds
+2026-11-30 07:05:03,436 | INFO | campushub | Function Completed: remove_enrollment
+2026-11-30 07:05:03,436 | INFO | campushub | Function Started: get_enrollment
+2026-11-30 07:05:03,437 | INFO | campushub | Execution time for get_enrollment: 0.000286 seconds
+2026-11-30 07:05:03,437 | INFO | campushub | Function Completed: get_enrollment
+2026-11-30 07:05:03,441 | INFO | campushub | Function Started: add_faculty
+2026-11-30 07:05:03,443 | INFO | campushub | Faculty Added: FC001
+2026-11-30 07:05:03,443 | INFO | campushub | Execution time for add_faculty: 0.001773 seconds
+2026-11-30 07:05:03,443 | INFO | campushub | Function Completed: add_faculty
+2026-11-30 07:05:03,443 | INFO | campushub | Function Started: update_faculty
+2026-11-30 07:05:03,445 | INFO | campushub | Faculty Updated: FC001
+2026-11-30 07:05:03,445 | INFO | campushub | Execution time for update_faculty: 0.002295 seconds
+2026-11-30 07:05:03,445 | INFO | campushub | Function Completed: update_faculty
+2026-11-30 07:05:03,445 | INFO | campushub | Function Started: remove_faculty
+2026-11-30 07:05:03,446 | INFO | campushub | Faculty Deleted: FC001
+2026-11-30 07:05:03,446 | INFO | campushub | Execution time for remove_faculty: 0.000820 seconds
+2026-11-30 07:05:03,446 | INFO | campushub | Function Completed: remove_faculty
+2026-11-30 07:05:03,446 | INFO | campushub | Function Started: get_faculty
+2026-11-30 07:05:03,446 | INFO | campushub | Execution time for get_faculty: 0.000287 seconds
+2026-11-30 07:05:03,446 | INFO | campushub | Function Completed: get_faculty
+2026-11-30 07:05:03,452 | INFO | campushub | Function Started: add_student
+2026-11-30 07:05:03,453 | INFO | campushub | Student Added: ST001
+2026-11-30 07:05:03,453 | INFO | campushub | Execution time for add_student: 0.001482 seconds
+2026-11-30 07:05:03,454 | INFO | campushub | Function Completed: add_student
+2026-11-30 07:05:03,454 | INFO | campushub | Function Started: get_student
+2026-11-30 07:05:03,455 | INFO | campushub | Execution time for get_student: 0.000968 seconds
+2026-11-30 07:05:03,455 | INFO | campushub | Function Completed: get_student
+2026-11-30 07:05:03,455 | INFO | campushub | Function Started: update_student
+2026-11-30 07:05:03,456 | INFO | campushub | Student Updated: ST001
+2026-11-30 07:05:03,456 | INFO | campushub | Execution time for update_student: 0.001582 seconds
+2026-11-30 07:05:03,456 | INFO | campushub | Function Completed: update_student
+2026-11-30 07:05:03,456 | INFO | campushub | Function Started: remove_student
+2026-11-30 07:05:03,459 | INFO | campushub | Student Deleted: ST001
+2026-11-30 07:05:03,459 | INFO | campushub | Execution time for remove_student: 0.002387 seconds
+2026-11-30 07:05:03,459 | INFO | campushub | Function Completed: remove_student
+2026-11-30 07:05:03,459 | INFO | campushub | Function Started: get_student
+2026-11-30 07:05:03,459 | INFO | campushub | Execution time for get_student: 0.000471 seconds
+2026-11-30 07:05:03,460 | INFO | campushub | Function Completed: get_student
+2026-11-30 07:05:03,464 | INFO | campushub | Function Started: add_student
+2026-11-30 07:05:03,465 | INFO | campushub | Student Added: ST001
+2026-11-30 07:05:03,466 | INFO | campushub | Execution time for add_student: 0.001766 seconds
+2026-11-30 07:05:03,466 | INFO | campushub | Function Completed: add_student
+2026-11-30 07:05:03,466 | INFO | campushub | Function Started: add_student
+2026-11-30 07:05:03,466 | INFO | campushub | Student Added: ST002
+2026-11-30 07:05:03,467 | INFO | campushub | Execution time for add_student: 0.000857 seconds
+2026-11-30 07:05:03,467 | INFO | campushub | Function Completed: add_student
+2026-11-30 07:05:03,467 | INFO | campushub | Function Started: list_students
+2026-11-30 07:05:03,467 | INFO | campushub | Execution time for list_students: 0.000279 seconds
+2026-11-30 07:05:03,467 | INFO | campushub | Function Completed: list_students
+2026-11-30 07:05:03,467 | INFO | campushub | Function Started: list_students
+2026-11-30 07:05:03,467 | INFO | campushub | Execution time for list_students: 0.000334 seconds
+2026-11-30 07:05:03,468 | INFO | campushub | Function Completed: list_students
+2026-11-30 07:05:03,478 | INFO | campushub | Function Started: add_student
+2026-11-30 07:05:03,479 | INFO | campushub | Student Added: ST001
+2026-11-30 07:05:03,479 | INFO | campushub | Execution time for add_student: 0.001311 seconds
+2026-11-30 07:05:03,479 | INFO | campushub | Function Completed: add_student
+2026-11-30 07:05:03,481 | INFO | campushub | Function Started: get_student
+2026-11-30 07:05:03,481 | INFO | campushub | Execution time for get_student: 0.000657 seconds
+2026-11-30 07:05:03,481 | INFO | campushub | Function Completed: get_student
+2026-11-30 07:05:11,796 | INFO | campushub | Function Started: list_students
+2026-11-30 07:05:11,798 | INFO | campushub | Execution time for list_students: 0.001618 seconds
+2026-11-30 07:05:11,798 | INFO | campushub | Function Completed: list_students
+2026-11-30 07:05:11,798 | INFO | campushub | Function Started: list_faculty
+2026-11-30 07:05:11,798 | INFO | campushub | Execution time for list_faculty: 0.000483 seconds
+2026-11-30 07:05:11,798 | INFO | campushub | Function Completed: list_faculty
+2026-11-30 07:05:11,798 | INFO | campushub | Function Started: list_courses
+2026-11-30 07:05:11,799 | INFO | campushub | Execution time for list_courses: 0.000398 seconds
+2026-11-30 07:05:11,799 | INFO | campushub | Function Completed: list_courses
+2026-11-30 07:05:11,799 | INFO | campushub | Function Started: list_enrollments
+2026-11-30 07:05:11,799 | INFO | campushub | Execution time for list_enrollments: 0.000323 seconds
+2026-11-30 07:05:11,799 | INFO | campushub | Function Completed: list_enrollments
+2026-11-30 07:05:11,800 | INFO | campushub | Function Started: list_students
+2026-11-30 07:05:11,801 | INFO | campushub | Execution time for list_students: 0.000841 seconds
+2026-11-30 07:05:11,801 | INFO | campushub | Function Completed: list_students
+2026-11-30 07:05:11,801 | INFO | campushub | Function Started: list_faculty
+2026-11-30 07:05:11,801 | INFO | campushub | Execution time for list_faculty: 0.000444 seconds
+2026-11-30 07:05:11,801 | INFO | campushub | Function Completed: list_faculty
+2026-11-30 07:05:11,802 | INFO | campushub | Function Started: list_courses
+2026-11-30 07:05:11,802 | INFO | campushub | Execution time for list_courses: 0.000314 seconds
+2026-11-30 07:05:11,802 | INFO | campushub | Function Completed: list_courses
+2026-11-30 07:05:11,803 | INFO | campushub | Function Started: list_faculty
+2026-11-30 07:05:11,803 | INFO | campushub | Function Started: list_courses
+2026-11-30 07:05:11,804 | INFO | campushub | Function Started: list_students
+2026-11-30 07:05:11,804 | INFO | campushub | Execution time for list_faculty: 0.000971 seconds
+2026-11-30 07:05:11,805 | INFO | campushub | Function Completed: list_faculty
+2026-11-30 07:05:11,805 | INFO | campushub | Execution time for list_courses: 0.001616 seconds
+2026-11-30 07:05:11,805 | INFO | campushub | Function Completed: list_courses
+2026-11-30 07:05:11,806 | INFO | campushub | Execution time for list_students: 0.001547 seconds
+2026-11-30 07:05:11,806 | INFO | campushub | Function Completed: list_students
+2026-11-30 07:05:21,703 | INFO | campushub | Function Started: add_student
+2026-11-30 07:05:21,706 | INFO | campushub | Student Added: ST001
+2026-11-30 07:05:21,706 | INFO | campushub | Execution time for add_student: 0.003395 seconds
+2026-11-30 07:05:21,706 | INFO | campushub | Function Completed: add_student
+2026-11-30 07:05:21,708 | INFO | campushub | Function Started: update_student
+2026-11-30 07:05:21,710 | INFO | campushub | Student Updated: ST001
+2026-11-30 07:05:21,710 | INFO | campushub | Execution time for update_student: 0.002711 seconds
+2026-11-30 07:05:21,710 | INFO | campushub | Function Completed: update_student
+2026-11-30 07:05:21,712 | INFO | campushub | Function Started: add_faculty
+2026-11-30 07:05:21,713 | INFO | campushub | Faculty Added: FC001
+2026-11-30 07:05:21,713 | INFO | campushub | Execution time for add_faculty: 0.001615 seconds
+2026-11-30 07:05:21,713 | INFO | campushub | Function Completed: add_faculty
+2026-11-30 07:05:21,714 | INFO | campushub | Function Started: update_faculty
+2026-11-30 07:05:21,716 | INFO | campushub | Faculty Updated: FC001
+2026-11-30 07:05:21,716 | INFO | campushub | Execution time for update_faculty: 0.001817 seconds
+2026-11-30 07:05:21,716 | INFO | campushub | Function Completed: update_faculty
+2026-11-30 07:05:21,718 | INFO | campushub | Function Started: add_course
+2026-11-30 07:05:21,719 | INFO | campushub | Course Added: CS001
+2026-11-30 07:05:21,719 | INFO | campushub | Execution time for add_course: 0.001438 seconds
+2026-11-30 07:05:21,719 | INFO | campushub | Function Completed: add_course
+2026-11-30 07:05:21,720 | INFO | campushub | Function Started: update_course
+2026-11-30 07:05:21,722 | INFO | campushub | Course Updated: CS001
+2026-11-30 07:05:21,722 | INFO | campushub | Execution time for update_course: 0.001798 seconds
+2026-11-30 07:05:21,722 | INFO | campushub | Function Completed: update_course
+2026-11-30 07:05:21,723 | INFO | campushub | Function Started: enroll_student
+2026-11-30 07:05:21,730 | INFO | campushub | Enrollment Created: EN001
+2026-11-30 07:05:21,730 | INFO | campushub | Execution time for enroll_student: 0.006969 seconds
+2026-11-30 07:05:21,730 | INFO | campushub | Function Completed: enroll_student
+2026-11-30 07:05:21,732 | INFO | campushub | Function Started: list_enrollments
+2026-11-30 07:05:21,732 | INFO | campushub | Execution time for list_enrollments: 0.000337 seconds
+2026-11-30 07:05:21,732 | INFO | campushub | Function Completed: list_enrollments
+2026-11-30 07:05:21,733 | INFO | campushub | Function Started: remove_enrollment
+2026-11-30 07:05:21,735 | INFO | campushub | Enrollment Deleted: EN001
+2026-11-30 07:05:21,735 | INFO | campushub | Execution time for remove_enrollment: 0.001464 seconds
+2026-11-30 07:05:21,735 | INFO | campushub | Function Completed: remove_enrollment
+2026-11-30 07:05:21,736 | INFO | campushub | Function Started: remove_student
+2026-11-30 07:05:21,737 | INFO | campushub | Student Deleted: ST001
+2026-11-30 07:05:21,737 | INFO | campushub | Execution time for remove_student: 0.001795 seconds
+2026-11-30 07:05:21,737 | INFO | campushub | Function Completed: remove_student
+2026-11-30 07:05:21,738 | INFO | campushub | Function Started: remove_faculty
+2026-11-30 07:05:21,739 | INFO | campushub | Faculty Deleted: FC001
+2026-11-30 07:05:21,739 | INFO | campushub | Execution time for remove_faculty: 0.000778 seconds
+2026-11-30 07:05:21,739 | INFO | campushub | Function Completed: remove_faculty
+2026-11-30 07:05:21,740 | INFO | campushub | Function Started: remove_course
+2026-11-30 07:05:21,742 | INFO | campushub | Course Deleted: CS001
+2026-11-30 07:05:21,742 | INFO | campushub | Execution time for remove_course: 0.001417 seconds
+2026-11-30 07:05:21,742 | INFO | campushub | Function Completed: remove_course
+2026-11-30 07:06:07,254 | INFO | campushub | Function Started: add_course
+2026-11-30 07:06:07,257 | INFO | campushub | Course Added: CS001
+2026-11-30 07:06:07,257 | INFO | campushub | Execution time for add_course: 0.002761 seconds
+2026-11-30 07:06:07,257 | INFO | campushub | Function Completed: add_course
+2026-11-30 07:06:07,257 | INFO | campushub | Function Started: update_course
+2026-11-30 07:06:07,259 | INFO | campushub | Course Updated: CS001
+2026-11-30 07:06:07,260 | INFO | campushub | Execution time for update_course: 0.002480 seconds
+2026-11-30 07:06:07,260 | INFO | campushub | Function Completed: update_course
+2026-11-30 07:06:07,260 | INFO | campushub | Function Started: remove_course
+2026-11-30 07:06:07,262 | INFO | campushub | Course Deleted: CS001
+2026-11-30 07:06:07,262 | INFO | campushub | Execution time for remove_course: 0.002201 seconds
+2026-11-30 07:06:07,262 | INFO | campushub | Function Completed: remove_course
+2026-11-30 07:06:07,262 | INFO | campushub | Function Started: get_course
+2026-11-30 07:06:07,262 | INFO | campushub | Execution time for get_course: 0.000321 seconds
+2026-11-30 07:06:07,262 | INFO | campushub | Function Completed: get_course
+2026-11-30 07:06:07,267 | INFO | campushub | Function Started: add_student
+2026-11-30 07:06:07,269 | INFO | campushub | Student Added: ST001
+2026-11-30 07:06:07,269 | INFO | campushub | Execution time for add_student: 0.001644 seconds
+2026-11-30 07:06:07,269 | INFO | campushub | Function Completed: add_student
+2026-11-30 07:06:07,269 | INFO | campushub | Function Started: add_course
+2026-11-30 07:06:07,271 | INFO | campushub | Course Added: CS001
+2026-11-30 07:06:07,271 | INFO | campushub | Execution time for add_course: 0.001400 seconds
+2026-11-30 07:06:07,271 | INFO | campushub | Function Completed: add_course
+2026-11-30 07:06:07,271 | INFO | campushub | Function Started: enroll_student
+2026-11-30 07:06:07,274 | INFO | campushub | Enrollment Created: EN001
+2026-11-30 07:06:07,274 | INFO | campushub | Execution time for enroll_student: 0.002846 seconds
+2026-11-30 07:06:07,274 | INFO | campushub | Function Completed: enroll_student
+2026-11-30 07:06:07,274 | INFO | campushub | Function Started: get_enrollment
+2026-11-30 07:06:07,275 | INFO | campushub | Execution time for get_enrollment: 0.000614 seconds
+2026-11-30 07:06:07,275 | INFO | campushub | Function Completed: get_enrollment
+2026-11-30 07:06:07,275 | INFO | campushub | Function Started: remove_enrollment
+2026-11-30 07:06:07,276 | INFO | campushub | Enrollment Deleted: EN001
+2026-11-30 07:06:07,276 | INFO | campushub | Execution time for remove_enrollment: 0.000813 seconds
+2026-11-30 07:06:07,276 | INFO | campushub | Function Completed: remove_enrollment
+2026-11-30 07:06:07,276 | INFO | campushub | Function Started: get_enrollment
+2026-11-30 07:06:07,276 | INFO | campushub | Execution time for get_enrollment: 0.000272 seconds
+2026-11-30 07:06:07,276 | INFO | campushub | Function Completed: get_enrollment
+2026-11-30 07:06:07,280 | INFO | campushub | Function Started: add_faculty
+2026-11-30 07:06:07,281 | INFO | campushub | Faculty Added: FC001
+2026-11-30 07:06:07,281 | INFO | campushub | Execution time for add_faculty: 0.001492 seconds
+2026-11-30 07:06:07,281 | INFO | campushub | Function Completed: add_faculty
+2026-11-30 07:06:07,281 | INFO | campushub | Function Started: update_faculty
+2026-11-30 07:06:07,283 | INFO | campushub | Faculty Updated: FC001
+2026-11-30 07:06:07,283 | INFO | campushub | Execution time for update_faculty: 0.002131 seconds
+2026-11-30 07:06:07,284 | INFO | campushub | Function Completed: update_faculty
+2026-11-30 07:06:07,284 | INFO | campushub | Function Started: remove_faculty
+2026-11-30 07:06:07,284 | INFO | campushub | Faculty Deleted: FC001
+2026-11-30 07:06:07,284 | INFO | campushub | Execution time for remove_faculty: 0.000686 seconds
+2026-11-30 07:06:07,284 | INFO | campushub | Function Completed: remove_faculty
+2026-11-30 07:06:07,284 | INFO | campushub | Function Started: get_faculty
+2026-11-30 07:06:07,285 | INFO | campushub | Execution time for get_faculty: 0.000276 seconds
+2026-11-30 07:06:07,285 | INFO | campushub | Function Completed: get_faculty
+2026-11-30 07:06:07,288 | INFO | campushub | Function Started: add_student
+2026-11-30 07:06:07,290 | INFO | campushub | Student Added: ST001
+2026-11-30 07:06:07,290 | INFO | campushub | Execution time for add_student: 0.001389 seconds
+2026-11-30 07:06:07,290 | INFO | campushub | Function Completed: add_student
+2026-11-30 07:06:07,290 | INFO | campushub | Function Started: get_student
+2026-11-30 07:06:07,290 | INFO | campushub | Execution time for get_student: 0.000640 seconds
+2026-11-30 07:06:07,290 | INFO | campushub | Function Completed: get_student
+2026-11-30 07:06:07,290 | INFO | campushub | Function Started: update_student
+2026-11-30 07:06:07,292 | INFO | campushub | Student Updated: ST001
+2026-11-30 07:06:07,292 | INFO | campushub | Execution time for update_student: 0.001383 seconds
+2026-11-30 07:06:07,292 | INFO | campushub | Function Completed: update_student
+2026-11-30 07:06:07,292 | INFO | campushub | Function Started: remove_student
+2026-11-30 07:06:07,293 | INFO | campushub | Student Deleted: ST001
+2026-11-30 07:06:07,294 | INFO | campushub | Execution time for remove_student: 0.001539 seconds
+2026-11-30 07:06:07,294 | INFO | campushub | Function Completed: remove_student
+2026-11-30 07:06:07,294 | INFO | campushub | Function Started: get_student
+2026-11-30 07:06:07,294 | INFO | campushub | Execution time for get_student: 0.000275 seconds
+2026-11-30 07:06:07,294 | INFO | campushub | Function Completed: get_student
+2026-11-30 07:06:07,297 | INFO | campushub | Function Started: add_student
+2026-11-30 07:06:07,298 | INFO | campushub | Student Added: ST001
+2026-11-30 07:06:07,298 | INFO | campushub | Execution time for add_student: 0.001358 seconds
+2026-11-30 07:06:07,298 | INFO | campushub | Function Completed: add_student
+2026-11-30 07:06:07,298 | INFO | campushub | Function Started: add_student
+2026-11-30 07:06:07,299 | INFO | campushub | Student Added: ST002
+2026-11-30 07:06:07,299 | INFO | campushub | Execution time for add_student: 0.000654 seconds
+2026-11-30 07:06:07,299 | INFO | campushub | Function Completed: add_student
+2026-11-30 07:06:07,299 | INFO | campushub | Function Started: list_students
+2026-11-30 07:06:07,299 | INFO | campushub | Execution time for list_students: 0.000242 seconds
+2026-11-30 07:06:07,299 | INFO | campushub | Function Completed: list_students
+2026-11-30 07:06:07,300 | INFO | campushub | Function Started: list_students
+2026-11-30 07:06:07,300 | INFO | campushub | Execution time for list_students: 0.000250 seconds
+2026-11-30 07:06:07,300 | INFO | campushub | Function Completed: list_students
+2026-11-30 07:06:07,310 | INFO | campushub | Function Started: add_student
+2026-11-30 07:06:07,312 | INFO | campushub | Student Added: ST001
+2026-11-30 07:06:07,312 | INFO | campushub | Execution time for add_student: 0.001490 seconds
+2026-11-30 07:06:07,312 | INFO | campushub | Function Completed: add_student
+2026-11-30 07:06:07,314 | INFO | campushub | Function Started: get_student
+2026-11-30 07:06:07,314 | INFO | campushub | Execution time for get_student: 0.000683 seconds
+2026-11-30 07:06:07,315 | INFO | campushub | Function Completed: get_student
