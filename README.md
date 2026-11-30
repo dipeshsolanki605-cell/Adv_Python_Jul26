@@ -156,4 +156,3 @@ CampusHubERP/
 └── README.md
 ```
 
-This is a classroom backend project. It does not include a separate graphical frontend or production authentication.
